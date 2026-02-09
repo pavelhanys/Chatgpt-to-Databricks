@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+*.pyc
+.gpt_db_config.json
